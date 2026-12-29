@@ -4,7 +4,7 @@
   void main()
   {
 
-/* int x, area,h;
+ int x, area,h;
  float pi;
   clrscr();
   pi=3.14;
